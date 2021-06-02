@@ -1,3 +1,4 @@
-Welcome to the mob-attack-tool wiki!
+Welcome to the Mob Attack Tool wiki!
 
+### Pages
 * [[Examples]]
